@@ -1,0 +1,16 @@
+{"time":"2025-10-14T15:16:04.0795023+08:00","level":"INFO","msg":"CreateBlog: received payload","status":1,"title":"django-q实现线程池","caller":"blogs.go:"}
+{"time":"2025-10-14T15:16:04.0795023+08:00","level":"INFO","msg":"CreateBlog: before create","status":1,"caller":"blogs.go:"}
+{"time":"2025-10-14T15:16:04.0855887+08:00","level":"INFO","msg":"CreateBlog: after create","id":1,"status":1,"caller":"blogs.go:"}
+{"time":"2025-10-14T15:16:04.0872402+08:00","level":"INFO","msg":"CreateBlog: after reload","id":1,"status":1,"caller":"blogs.go:¢"}
+{"time":"2025-10-14T15:23:02.0881072+08:00","level":"INFO","msg":"CreateBlog: received payload","status":1,"title":"双token实现token无感刷新","caller":"blogs.go:"}
+{"time":"2025-10-14T15:23:02.0881072+08:00","level":"INFO","msg":"CreateBlog: before create","status":1,"caller":"blogs.go:"}
+{"time":"2025-10-14T15:23:02.0960089+08:00","level":"INFO","msg":"CreateBlog: after create","id":2,"status":1,"caller":"blogs.go:"}
+{"time":"2025-10-14T15:23:02.096548+08:00","level":"INFO","msg":"CreateBlog: after reload","id":2,"status":1,"caller":"blogs.go:¢"}
+{"time":"2025-10-15T09:57:35.0571993+08:00","level":"INFO","msg":"CreateBlog: received payload","status":1,"title":"django使用celetry创建线程池","caller":"blogs.go:"}
+{"time":"2025-10-15T09:57:35.0571993+08:00","level":"INFO","msg":"CreateBlog: before create","status":1,"caller":"blogs.go:"}
+{"time":"2025-10-15T09:57:35.0611082+08:00","level":"INFO","msg":"CreateBlog: after create","id":3,"status":1,"caller":"blogs.go:"}
+{"time":"2025-10-15T09:57:35.0623621+08:00","level":"INFO","msg":"CreateBlog: after reload","id":3,"status":1,"caller":"blogs.go:¢"}
+{"time":"2025-10-15T13:09:33.1678337+08:00","level":"INFO","msg":"CreateBlog: received payload","status":1,"title":"震惊！一男子上班睡觉！","caller":"blogs.go:"}
+{"time":"2025-10-15T13:09:33.169415+08:00","level":"INFO","msg":"CreateBlog: before create","status":1,"caller":"blogs.go:"}
+{"time":"2025-10-15T13:09:33.1751225+08:00","level":"INFO","msg":"CreateBlog: after create","id":4,"status":1,"caller":"blogs.go:"}
+{"time":"2025-10-15T13:09:33.176153+08:00","level":"INFO","msg":"CreateBlog: after reload","id":4,"status":1,"caller":"blogs.go:¢"}

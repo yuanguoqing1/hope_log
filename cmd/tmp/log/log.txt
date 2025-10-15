@@ -1,0 +1,20 @@
+{"time":"2025-10-14T13:33:41.6269224+08:00","level":"ERROR","msg":"读取配置文件失败","error":"open ../config/config.yaml: The system cannot find the path specified.","caller":"configs.go:I"}
+{"time":"2025-10-14T13:33:41.6435767+08:00","level":"ERROR","msg":"加载配置文件失败","err":"读取配置文件失败: open ../config/config.yaml: The system cannot find the path specified.","caller":"main.go:\u0012"}
+{"time":"2025-10-14T13:35:35.3179746+08:00","level":"ERROR","msg":"读取配置文件失败","error":"open ../config/config.yaml: The system cannot find the path specified.","caller":"configs.go:I"}
+{"time":"2025-10-14T13:35:35.3314564+08:00","level":"ERROR","msg":"加载配置文件失败","err":"读取配置文件失败: open ../config/config.yaml: The system cannot find the path specified.","caller":"main.go:\u0012"}
+{"time":"2025-10-14T13:36:02.2638219+08:00","level":"ERROR","msg":"读取配置文件失败","error":"open ../config/config.yaml: The system cannot find the path specified.","caller":"configs.go:I"}
+{"time":"2025-10-14T13:36:02.2787057+08:00","level":"ERROR","msg":"加载配置文件失败","err":"读取配置文件失败: open ../config/config.yaml: The system cannot find the path specified.","caller":"main.go:\u0012"}
+{"time":"2025-10-14T13:36:11.2475795+08:00","level":"ERROR","msg":"读取配置文件失败","error":"open ../config/config.yaml: The system cannot find the path specified.","caller":"configs.go:I"}
+{"time":"2025-10-14T13:36:11.2610364+08:00","level":"ERROR","msg":"加载配置文件失败","err":"读取配置文件失败: open ../config/config.yaml: The system cannot find the path specified.","caller":"main.go:\u0012"}
+{"time":"2025-10-14T13:36:32.939985+08:00","level":"ERROR","msg":"读取配置文件失败","error":"open ../config/config.yaml: The system cannot find the path specified.","caller":"configs.go:I"}
+{"time":"2025-10-14T13:36:32.9586565+08:00","level":"ERROR","msg":"加载配置文件失败","err":"读取配置文件失败: open ../config/config.yaml: The system cannot find the path specified.","caller":"main.go:\u0012"}
+{"time":"2025-10-14T13:36:46.8138447+08:00","level":"ERROR","msg":"读取配置文件失败","error":"open ../config/config.yaml: The system cannot find the path specified.","caller":"configs.go:I"}
+{"time":"2025-10-14T13:36:46.8382974+08:00","level":"ERROR","msg":"加载配置文件失败","err":"读取配置文件失败: open ../config/config.yaml: The system cannot find the path specified.","caller":"main.go:\u0012"}
+{"time":"2025-10-14T13:36:47.9117187+08:00","level":"ERROR","msg":"读取配置文件失败","error":"open ../config/config.yaml: The system cannot find the path specified.","caller":"configs.go:I"}
+{"time":"2025-10-14T13:36:47.9347162+08:00","level":"ERROR","msg":"加载配置文件失败","err":"读取配置文件失败: open ../config/config.yaml: The system cannot find the path specified.","caller":"main.go:\u0012"}
+{"time":"2025-10-14T13:36:59.4678667+08:00","level":"ERROR","msg":"读取配置文件失败","error":"open ../config/config.yaml: The system cannot find the path specified.","caller":"configs.go:I"}
+{"time":"2025-10-14T13:36:59.4831761+08:00","level":"ERROR","msg":"加载配置文件失败","err":"读取配置文件失败: open ../config/config.yaml: The system cannot find the path specified.","caller":"main.go:\u0012"}
+{"time":"2025-10-14T13:37:42.4496252+08:00","level":"ERROR","msg":"读取配置文件失败","error":"open ../config/config.yaml: The system cannot find the path specified.","caller":"configs.go:I"}
+{"time":"2025-10-14T13:37:42.464334+08:00","level":"ERROR","msg":"加载配置文件失败","err":"读取配置文件失败: open ../config/config.yaml: The system cannot find the path specified.","caller":"main.go:\u0012"}
+{"time":"2025-10-14T13:38:51.4184666+08:00","level":"ERROR","msg":"读取配置文件失败","error":"open ../config/config.yaml: The system cannot find the path specified.","caller":"configs.go:I"}
+{"time":"2025-10-14T13:38:51.4321356+08:00","level":"ERROR","msg":"加载配置文件失败","err":"读取配置文件失败: open ../config/config.yaml: The system cannot find the path specified.","caller":"main.go:\u0012"}

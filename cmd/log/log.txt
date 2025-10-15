@@ -1,0 +1,2 @@
+{"time":"2025-10-14T13:39:21.5911857+08:00","level":"ERROR","msg":"读取配置文件失败","error":"open config/config.yaml: The system cannot find the path specified.","caller":"configs.go:I"}
+{"time":"2025-10-14T13:39:21.6049158+08:00","level":"ERROR","msg":"加载配置文件失败","err":"读取配置文件失败: open config/config.yaml: The system cannot find the path specified.","caller":"main.go:\u0013"}
